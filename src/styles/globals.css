@@ -1,0 +1,12 @@
+
+@import "tailwind/preflight";
+@tailwind utilities;
+
+/* Custom Global Styles */
+body {
+  font-family: Arial, sans-serif;
+}
+
+a {
+  transition: color 0.3s;
+}
